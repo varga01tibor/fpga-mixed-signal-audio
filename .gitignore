@@ -1,0 +1,20 @@
+# Quartus build output and per-user files
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/
+.qsys_edit/
+*.qws
+*.bak
+*.sof
+*.pof
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.qarlog
+# OS
+.DS_Store
